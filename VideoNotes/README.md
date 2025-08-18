@@ -33,5 +33,5 @@ Think of it like highlighting parts of a book, but for videos—perfect for long
 - Contributions and improvements are welcome!
 
 ## License
-This project is open source and can be freely used and modified.
+This project is open source and can be freely used and modified. Feel free to contribute any changes you see fit.
 
