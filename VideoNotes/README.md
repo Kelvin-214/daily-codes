@@ -9,12 +9,13 @@ Think of it like highlighting parts of a book, but for videos—perfect for long
 - Hover over or click timeline dots to see notes.
 - Easy to install and use on VLC (Linux, Windows).
 
-## Installation for Linux
+## Installation
+### For Linux
 1. Copy `video_notes.lua` into VLC's Lua extensions folder:
 2. Restart VLC.
 3. Play a video and go to **View → Extensions → Video Notes**.
 
-## Installation for Windows
+### For Windows
 1. Copy `video_notes.lua` into VLC's Lua extensions folder:
    C:\Users\<YourUsername>\AppData\Roaming\vlc\lua\extensions\
    - If the folder doesn’t exist, create it.
