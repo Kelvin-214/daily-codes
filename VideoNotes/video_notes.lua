@@ -91,7 +91,7 @@ function save_notes()
     end
 end
 
--- Load notes from JSON file
+-- Load notes from JSON file:
 function load_notes()
     local f = io.open(json_file, "r")
     if f then
